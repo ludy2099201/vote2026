@@ -1,5 +1,8 @@
 # vote2026
 
+> **Canonical upstream 是 [`ting07081010-ui/vote2026`](https://github.com/ting07081010-ui/vote2026)。**
+> 這個 fork（`ludy2099201/vote2026`）只作為 contribution workspace：請在 feature branch 準備變更，並把 PR 開到 upstream `main`。不要把此 repo 的 `main`、fork GitHub Pages 或任何臨時分支當成正式部署主線；正式網站是 <https://ting07081010-ui.github.io/vote2026/>。
+
 ## Candidate data
 
 `data/candidates-2026.json` is the source of truth for the initial candidate
